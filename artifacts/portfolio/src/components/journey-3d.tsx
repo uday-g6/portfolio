@@ -12,7 +12,9 @@ export type ShapeId =
   | "sphere" | "core" | "timeline" | "matrix" | "graph"
   | "constellation" | "badge" | "stack" | "converge";
 
-const ORDER: ShapeId[] = ["sphere", "core", "timeline", "matrix", "graph", "constellation", "badge", "stack", "converge"];
+const ORDER: ShapeId[] = ["sphere", "core", "timeline", "matrix", "graph", "badge", "stack", "converge"];
+// Seeds keep the original positions so each remaining shape looks exactly as before.
+const SEED_ORDER: ShapeId[] = ["sphere", "core", "timeline", "matrix", "graph", "constellation", "badge", "stack", "converge"];
 
 type V = { x: number; y: number; z: number };
 type Shape = { pts: V[]; edges: [number, number][]; hubs: boolean[]; lanes?: number[][] };
@@ -73,7 +75,7 @@ function finalize(b: Builder, N: number, r: () => number): Shape {
 
 // ---------- the eleven structures ----------
 function build(id: ShapeId, N: number, variant = 0): Shape {
-  const r = rng(7 + ORDER.indexOf(id) * 101 + variant * 13);
+  const r = rng(7 + SEED_ORDER.indexOf(id) * 101 + variant * 13);
   const b = new Builder();
   switch (id) {
     case "sphere": { // Hero — cyber network
@@ -212,10 +214,10 @@ const MOTION: Record<ShapeId, { spin: number; tilt: number; scale: number }> = {
 
 
 // ---------- the journey ----------
-const SECTIONS = ["hero", "about", "experience", "skills", "assessments", "projects", "certifications", "education", "contact"];
+const SECTIONS = ["hero", "about", "experience", "skills", "assessments", "certifications", "education", "contact"];
 // Which side each state sits on: the same side as that section's big 01–10 number,
 // so the section's information stays on the opposite side.
-const SIDE: ("L" | "R")[] = ["R", "R", "L", "R", "L", "R", "L", "R", "L"];
+const SIDE: ("L" | "R")[] = ["R", "R", "L", "R", "L", "R", "L", "L"];
 
 function mount(track: HTMLDivElement, canvas: HTMLCanvasElement) {
   const ctx = canvas.getContext("2d");

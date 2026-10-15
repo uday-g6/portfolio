@@ -1,4 +1,4 @@
-import { FolderLock, ScanSearch, type LucideIcon } from "lucide-react";
+import { ScanSearch, type LucideIcon } from "lucide-react";
 import SectionIcon from "./section-icon";
 import type { ReactNode } from "react";
 import { motion } from "framer-motion";
@@ -10,7 +10,7 @@ const ASSESSMENTS: Project[] = [
     num: "01",
     title: "Production Android APK Security Assessments",
     context: "Professional work · Wizzybox Private Limited · Client: Finacus Solutions Pvt. Ltd. (Banking & Financial Domain)",
-    desc: "100+ production Android APK security assessments aligned to OWASP MASVS / MASTG and the OWASP Mobile Top 10 — static analysis, APK reverse engineering, dynamic/runtime testing and Frida-based dynamic testing (60+ applications), followed by CVSS-rated reporting, remediation support, retesting and closure.",
+    desc: "100+ production Android APK security assessments informed by the OWASP Mobile Top 10 — static analysis, APK reverse engineering, dynamic/runtime testing and Frida-based dynamic testing (60+ applications), followed by CVSS-rated reporting, remediation support, retesting and closure.",
     tools: ["MobSF", "JADX", "Apktool", "Frida", "Burp Suite", "ADB", "Android Studio"],
     coverage: ["SSL pinning testing & bypass", "Root & emulator detection", "Certificate validation", "Debugging, developer mode & proxy/VPN detection", "App integrity & anti-hooking protections", "Insecure data storage & hardcoded secrets", "Android component configuration", "Cryptographic implementations"],
   },
@@ -19,19 +19,8 @@ const ASSESSMENTS: Project[] = [
     title: "API & Web Application VAPT",
     context: "Professional work · Wizzybox Private Limited · Client: Finacus Solutions Pvt. Ltd. (Banking & Financial Domain)",
     desc: "Intercepting API traffic of the banking applications with Burp Suite to test the REST APIs behind them, plus web application VAPT with Burp Suite and OWASP ZAP against OWASP Top 10 risk areas — every finding validated with reproducible PoC steps and reported with CVSS and CWE.",
-    tools: ["Burp Suite", "OWASP ZAP", "Postman"],
+    tools: ["Burp Suite", "OWASP ZAP"],
     coverage: ["Authentication & authorization", "BOLA / IDOR", "Injection vulnerabilities", "Session handling", "Insecure data handling", "OWASP Top 10 & OWASP API Security Top 10"],
-  },
-];
-
-const LAB_PROJECTS: Project[] = [
-  {
-    num: "01",
-    title: "Web Application Penetration Testing Lab",
-    context: "Lab project · Deliberately vulnerable applications (DVWA, WebGoat)",
-    desc: "Tested deliberately vulnerable web applications (DVWA, WebGoat) across the OWASP Top 10, and practised authentication and session testing — login bypass, session token analysis, privilege escalation and request manipulation — using Burp Suite and OWASP ZAP.",
-    tools: ["Burp Suite", "OWASP ZAP", "SQLmap", "DVWA", "WebGoat"],
-    coverage: ["SQL injection", "Cross-site scripting (XSS)", "CSRF", "Broken authentication", "Session management flaws", "Broken access control"],
   },
 ];
 
@@ -125,8 +114,4 @@ export default function Projects() {
       }
     />
   );
-}
-
-export function LabProjects() {
-  return <ProjectSection id="projects" num="05" label="Projects" side="right" bg="bg-[var(--bg-paper-darker)]" items={LAB_PROJECTS} icon={FolderLock} />;
 }

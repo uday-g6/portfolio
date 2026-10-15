@@ -1,6 +1,6 @@
 const items = [
   "Android APK Security", "Mobile VAPT", "Frida", "SSL Pinning Testing",
-  "Root & Emulator Detection", "OWASP MASVS / MASTG", "Postman",
+  "Root & Emulator Detection", "OWASP Mobile Top 10", "Token Validation",
   "APK Reverse Engineering", "JADX", "Apktool", "MobSF", "Burp Suite",
   "API Security Testing", "BOLA / IDOR", "CVSS Reporting", "Static Analysis", "Dynamic Analysis",
 ];
