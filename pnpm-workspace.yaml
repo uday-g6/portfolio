@@ -25,7 +25,9 @@
 #     - typescript
 #
 # ============================================================================
-minimumReleaseAge: 1440
+minimumReleaseAge: 10080
+blockExoticSubdeps: true
+trustPolicy: no-downgrade
 
 minimumReleaseAgeExclude:
   # Exclude @replit scoped packages from the minimum release age check.
