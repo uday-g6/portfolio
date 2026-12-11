@@ -53,12 +53,12 @@ export default function Hero() {
         </div>
 
         {/* Name */}
-        <div className="my-auto py-12">
+        <div className="my-auto py-8 md:py-10">
           <motion.h1
             initial={{ opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
-            className="font-display font-light leading-[1.08] tracking-[-0.03em] text-[var(--text-ink)] text-[clamp(5.5rem,15vw,14rem)]"
+            className="font-display font-light leading-[1.08] tracking-[-0.03em] text-[var(--text-ink)] text-[clamp(4.5rem,11vw,10rem)]"
           >
             Uday G
           </motion.h1>
@@ -67,7 +67,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.35 }}
-            className="mt-6 text-[var(--text-ink-muted)] text-xl md:text-2xl font-light tracking-wide max-w-2xl"
+            className="mt-5 text-[var(--text-ink)] text-lg md:text-xl font-light tracking-wide max-w-2xl"
           >
             Security Test Engineer — Android & Mobile Application Security
           </motion.p>
@@ -76,7 +76,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.45 }}
-            className="mt-5 text-[var(--text-ink-muted)] text-lg md:text-xl font-light tracking-wide max-w-3xl"
+            className="mt-4 text-[var(--text-ink-muted)] text-base md:text-lg font-light tracking-wide max-w-3xl"
           >
             Mobile VAPT · API Security · Android APK Security Testing · APK Reverse Engineering · Frida · Burp Suite · MobSF · JADX
           </motion.p>
@@ -89,7 +89,7 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.5 }}
           className="flex flex-col md:flex-row items-start md:items-end justify-between gap-8 border-t border-[var(--border-thin)] pt-8"
         >
-          <p className="text-[var(--text-ink-muted)] text-sm md:text-base leading-[1.85] font-light max-w-md">
+          <p className="text-[var(--text-ink)] text-sm md:text-base leading-[1.8] font-light max-w-md">
             Security Test Engineer at Wizzybox Private Limited with 1+ years of hands-on experience in Android/mobile application security, Mobile VAPT and API security for banking and financial applications. I contribute across the VAPT lifecycle — security testing, vulnerability validation, remediation support, retesting and CVSS-rated reporting. Open to Application Security, Mobile Security and Security Test Engineer roles in Bengaluru or remote.
           </p>
 

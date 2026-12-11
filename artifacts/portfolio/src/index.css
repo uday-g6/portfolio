@@ -12,37 +12,37 @@
      ============================================================ */
 
   /* Backgrounds */
-  --bg-paper: #1B3A4B;           /* Charcoal blue — main background */
-  --bg-paper-light: #1B3A4B;     /* Charcoal blue — section backgrounds */
-  --bg-paper-dark: #144552;      /* Teal-blue — accent panels */
-  --bg-paper-darker: #212F45;    /* Deep space blue — section backgrounds */
-  --bg-card: #144552;            /* Teal-blue cards */
-  --bg-card-hover: #0B525B;      /* Deep teal card hover */
-  --bg-dark: #272640;            /* Space indigo — dark sections */
-  --bg-dark-elevated: #312244;   /* Midnight violet — elevated dark */
-  --bg-dark-hover: #312244;      /* Midnight violet — dark hover */
+  --bg-paper: #071B24;           /* Charcoal blue — main background */
+  --bg-paper-light: #0B222C;     /* Charcoal blue — section backgrounds */
+  --bg-paper-dark: #102D35;      /* Teal-blue — accent panels */
+  --bg-paper-darker: #06151C;    /* Deep space blue — section backgrounds */
+  --bg-card: #102D35;            /* Teal-blue cards */
+  --bg-card-hover: #16434A;      /* Deep teal card hover */
+  --bg-dark: #06151C;            /* Space indigo — dark sections */
+  --bg-dark-elevated: #0D2730;   /* Midnight violet — elevated dark */
+  --bg-dark-hover: #123640;      /* Midnight violet — dark hover */
 
   /* Text */
-  --text-ink: #F1F6F7;           /* Primary text — near white */
-  --text-ink-muted: #CFDDE1;     /* Muted text */
-  --text-ink-light: #A8C0C6;     /* Light text (≥4.5:1 on every surface) */
+  --text-ink: #F3F8F5;           /* Primary text — near white */
+  --text-ink-muted: #CFDDD6;     /* Muted text */
+  --text-ink-light: #A9C0B5;     /* Light text (≥4.5:1 on every surface) */
   --text-white: #FFFFFF;
-  --text-white-muted: #E8E8E8;
-  --text-white-dim: #B8B8B8;
+  --text-white-muted: #E8F0EB;
+  --text-white-dim: #B8C9C0;
 
   /* Accents — Teal system */
-  --accent-gold: #006466;        /* Stormy teal — primary accent, buttons, lines */
-  --accent-gold-dim: #065A60;    /* Secondary dark teal */
-  --accent-gold-light: #065A60;  /* Hover state for teal fills */
-  --accent-gold-muted: #0064664D; /* Teal with opacity (30%) */
-  --accent-gold-subtle: #0064661A; /* Teal with opacity (10%) */
-  --accent-gold-border: #006466;  /* Teal lines and borders */
-  --accent-gold-text: #7FD6D2;   /* Light teal — accent TEXT on dark surfaces (≥4.5:1) */
+  --accent-gold: #00C875;        /* Stormy teal — primary accent, buttons, lines */
+  --accent-gold-dim: #00A862;    /* Secondary dark teal */
+  --accent-gold-light: #39E69A;  /* Hover state for teal fills */
+  --accent-gold-muted: #00C8754D; /* Teal with opacity (30%) */
+  --accent-gold-subtle: #00C8751A; /* Teal with opacity (10%) */
+  --accent-gold-border: #168A61;  /* Teal lines and borders */
+  --accent-gold-text: #69E6A7;   /* Light teal — accent TEXT on dark surfaces (≥4.5:1) */
 
   /* Borders & Lines */
-  --border-thin: #2E5A6B;        /* Subtle teal-blue borders */
-  --border-thin-dark: #3A3960;   /* Borders on indigo surfaces */
-  --border-medium: #3B6B7C;      /* Medium borders */
+  --border-thin: #21434A;        /* Subtle teal-blue borders */
+  --border-thin-dark: #183A40;   /* Borders on indigo surfaces */
+  --border-medium: #32605C;      /* Medium borders */
   --border-focus: var(--accent-gold-text);  /* Focus ring */
   --border-error: #E86C5A;       /* Error border */
 
@@ -65,7 +65,7 @@
   --muted-foreground: var(--text-ink-light);
 
   --accent: var(--accent-gold);
-  --accent-foreground: var(--text-ink);
+  --accent-foreground: #06151C;
   --accent-hover: var(--accent-gold-dim);
 
   --destructive: var(--border-error);
