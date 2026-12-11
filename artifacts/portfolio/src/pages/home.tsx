@@ -1,3 +1,4 @@
+import { lazy, Suspense, useEffect, useState } from "react";
 import Navbar from "@/components/navbar";
 import Hero from "@/components/hero";
 import Marquee from "@/components/marquee";
@@ -12,9 +13,17 @@ import Footer from "@/components/footer";
 import BackToTop from "@/components/back-to-top";
 import ProgressBar from "@/components/progress-bar";
 import CursorSpotlight from "@/components/cursor-spotlight";
-import Journey3D from "@/components/journey-3d";
+const Journey3D = lazy(() => import("@/components/journey-3d"));
+
 
 export default function Home() {
+  const [showJourney3D, setShowJourney3D] = useState(false);
+
+  useEffect(() => {
+    const timer = window.setTimeout(() => setShowJourney3D(true), 1000);
+    return () => window.clearTimeout(timer);
+  }, []);
+
   return (
     <div className="min-h-[100dvh] text-foreground font-sans bg-[var(--bg-paper-light)]">
       <ProgressBar />
@@ -32,7 +41,7 @@ export default function Home() {
         <Certifications />
         <Education />
         <Contact />
-        <Journey3D />
+        <Suspense fallback={null}>{showJourney3D && <Journey3D />}</Suspense>
         </div>
       </main>
       <Footer />

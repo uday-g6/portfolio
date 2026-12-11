@@ -34,10 +34,10 @@ export default function About() {
             </h2>
             <div className="flex flex-col gap-5 max-w-xl">
               <p className="text-body text-[var(--text-ink-muted)]">
-                I'm a Security Test Engineer specializing in Android and mobile application security, Mobile VAPT and API security, with 1+ years of hands-on security testing experience. I've completed 100+ production Android APK security assessments — covering static analysis with MobSF, JADX and Apktool, APK reverse engineering, dynamic/runtime testing and API security testing — and performed Frida-based dynamic testing across 60+ applications.
+                I'm a Security Test Engineer specializing in Android and mobile application security, Mobile VAPT and API security, with 1+ years of hands-on security testing experience. I've completed 100+ production Android APK security assessments — covering static analysis with MobSF, JADX and Apktool, APK reverse engineering, dynamic/runtime testing and API security testing — and performed Frida-based dynamic testing across 60+ applications using existing scripts.
               </p>
               <p className="text-body text-[var(--text-ink-muted)]">
-                I go beyond automated scanning: every finding is validated manually with reproducible PoC steps, CVSS scoring and CWE classification. I've authored 50+ CVSS-rated vulnerability reports and work with 10+ developers daily on remediation, retesting of fixed builds and formal closure.
+                I go beyond automated scanning: every finding is validated manually with reproducible PoC steps, CVSS scoring and CWE classification. I've documented 50+ security findings with CVSS scoring and CWE classification, and collaborated with 10+ developers on remediation, retesting of fixed builds and formal closure.
               </p>
               <p className="text-body text-[var(--text-ink-muted)]">
                 I work at Wizzybox Private Limited (employer), testing applications for the client Finacus Solutions Pvt. Ltd. in the banking and financial domain. I'm open to Application Security, Mobile Security and Security Test Engineer roles in Bengaluru or remote.

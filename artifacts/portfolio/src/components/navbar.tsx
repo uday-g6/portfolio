@@ -94,11 +94,11 @@ export default function Navbar() {
             Open to Work
           </div>
           <a
-            href="/Uday_G_Application_Security_Resume.pdf"
-            download="Uday_G_Application_Security_Resume.pdf"
+            href="https://drive.google.com/file/d/1o3JNoWApKjpYtTI3Yf7AE8SxbMEdhPUw/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+
             className="text-label border border-[var(--accent-gold)] text-[var(--accent-gold)] px-5 py-2 hover:bg-[var(--accent-gold)] hover:text-white transition-all duration-300 font-medium"
           >
-            Download Resume
+            View Resume
           </a>
         </div>
 
@@ -130,12 +130,12 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="/Uday_G_Application_Security_Resume.pdf"
-              download="Uday_G_Application_Security_Resume.pdf"
+              href="https://drive.google.com/file/d/1o3JNoWApKjpYtTI3Yf7AE8SxbMEdhPUw/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+
               onClick={() => setMobileOpen(false)}
               className="text-sm tracking-widest uppercase text-[var(--accent-gold)]"
             >
-              Download Resume
+              View Resume
             </a>
             <div className="pt-4 border-t border-[var(--border-thin)] flex items-center gap-2 text-label text-[var(--text-ink-light)] uppercase tracking-widest">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />

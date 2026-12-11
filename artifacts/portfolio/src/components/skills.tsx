@@ -10,7 +10,7 @@ const SKILL_TIPS: Record<string, string> = {
   "APK Reverse Engineering": "Static APK analysis with JADX, Apktool and MobSF — application logic, Android component configurations, hardcoded secrets, data storage and cryptographic implementations — alongside hands-on dynamic security testing of Android apps, practised since my internship",
   "Static Analysis": "Source- and bytecode-level review for insecure storage, hardcoded secrets, and Android component configurations",
   "Dynamic Analysis": "Runtime testing with live traffic interception and behavioural observation on device / emulator",
-  "Frida": "Frida-based dynamic testing across 60+ applications for runtime security testing and validation",
+  "Frida": "Frida-based dynamic testing across 60+ applications using existing scripts for runtime security testing and validation",
   "MobSF": "Automated static & dynamic analysis framework for mobile applications",
   "JADX": "Java decompiler for reading APK source code and identifying vulnerabilities",
   "Apktool": "Decode APKs for inspection and analysis of resources, manifest and smali code",

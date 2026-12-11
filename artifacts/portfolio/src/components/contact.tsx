@@ -83,8 +83,8 @@ export default function Contact() {
                 <a href="https://github.com/uday-g6" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white/50 hover:text-[var(--accent-gold)] transition-colors text-label tracking-widest uppercase">
                   <SiGithub className="h-3.5 w-3.5" /> GitHub
                 </a>
-                <a href="/Uday_G_Application_Security_Resume.pdf" download="Uday_G_Application_Security_Resume.pdf" className="text-white/50 hover:text-[var(--accent-gold)] transition-colors text-label tracking-widest uppercase">
-                  Resume (PDF)
+                <a href="https://drive.google.com/file/d/1o3JNoWApKjpYtTI3Yf7AE8SxbMEdhPUw/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="text-white/50 hover:text-[var(--accent-gold)] transition-colors text-label tracking-widest uppercase">
+                  View Resume
                 </a>
               </div>
             </div>
@@ -115,8 +115,8 @@ export default function Contact() {
                 </p>
                 <div className="grid sm:grid-cols-2 gap-6">
                   {[
-                    { id: "name", label: "Name", type: "text", ph: "Jane Smith" },
-                    { id: "email", label: "Email", type: "email", ph: "jane@company.com" },
+                    { id: "name", label: "Name", type: "text", ph: "Your name" },
+                    { id: "email", label: "Email", type: "email", ph: "you@example.com" },
                   ].map(f => (
                     <div key={f.id} className="flex flex-col gap-2">
                       <label htmlFor={`contact-${f.id}`} className="label-base text-white/60!">{f.label}</label>
@@ -126,7 +126,7 @@ export default function Contact() {
                 </div>
                 <div className="flex flex-col gap-2">
                   <label htmlFor="contact-message" className="label-base text-white/60!">Message</label>
-                  <textarea id="contact-message" name="message" required rows={5} placeholder="Hi Uday, I'm reaching out about..." className="border-b border-white/15 bg-transparent py-2.5 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-[var(--accent-gold)] transition-colors resize-none" />
+                  <textarea id="contact-message" name="message" required rows={5} placeholder="Please briefly describe your message or opportunity..." className="border-b border-white/15 bg-transparent py-2.5 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-[var(--accent-gold)] transition-colors resize-none" />
                 </div>
                 {error && (
                   <p className="text-sm text-red-400">Something went wrong sending your message — please email me directly instead.</p>
