@@ -9,7 +9,7 @@ const ASSESSMENTS: Project[] = [
   {
     num: "01",
     title: "Production Android APK Security Assessments",
-    context: "Professional work · Wizzybox Private Limited · Client: Finacus Solutions Pvt. Ltd. (Banking & Financial Domain)",
+    context: "Professional work · WizzyBox Private Limited · Client: Finacus Solutions Pvt. Ltd. (Banking & Financial Domain)",
     desc: "100+ production Android APK security assessments informed by the OWASP Mobile Top 10 — static analysis, APK reverse engineering, dynamic/runtime testing and Frida-based dynamic testing using existing scripts (60+ applications), followed by CVSS-rated reporting, remediation support, retesting and closure.",
     tools: ["MobSF", "JADX", "Apktool", "Frida", "Burp Suite", "ADB", "Android Studio"],
     coverage: ["SSL pinning testing & bypass", "Root & emulator detection", "Certificate validation", "Debugging, developer mode & proxy/VPN detection", "App integrity & anti-hooking protections", "Insecure data storage & hardcoded secrets", "Android component configuration", "Cryptographic implementations"],
@@ -17,7 +17,7 @@ const ASSESSMENTS: Project[] = [
   {
     num: "02",
     title: "Supporting Web Application VAPT",
-    context: "Professional work · Wizzybox Private Limited · Client: Finacus Solutions Pvt. Ltd. (Banking & Financial Domain)",
+    context: "Professional work · WizzyBox Private Limited · Client: Finacus Solutions Pvt. Ltd. (Banking & Financial Domain)",
     desc: "Performed supporting web application security testing using Burp Suite and OWASP ZAP, following OWASP Top 10 testing practices. Findings were validated with reproducible PoC steps and documented with severity, impact and remediation guidance.",
     tools: ["Burp Suite", "OWASP ZAP"],
     coverage: ["SQL injection testing", "Cross-site scripting (XSS)", "Security misconfiguration", "Broken access control checks", "Session management checks", "OWASP Top 10 risk areas"],

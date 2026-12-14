@@ -150,7 +150,7 @@ export default function Hero() {
       >
         {[
           { num: "100+", label: "Android APK Security Assessments" },
-          { num: "60+", label: "Applications Tested Using Frida Scripts" },
+          { num: "60+", label: "Applications Tested Using Existing Frida Scripts" },
           { num: "50+", label: "Security Findings Documented" },
           { num: "10+", label: "Developers Collaborated With" },
         ].map((s, i) => (

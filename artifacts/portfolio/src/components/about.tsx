@@ -42,12 +42,6 @@ export default function About() {
               <p className="text-body text-[var(--text-ink-muted)]">
                 I work at WizzyBox Private Limited, testing applications for the client Finacus Solutions Pvt. Ltd. in the banking and financial domain. I'm interested in Android Security Testing, Mobile Application Security and Mobile VAPT opportunities in Bengaluru.
               </p>
-              <div className="mt-2 inline-flex items-center gap-3 border border-[var(--accent-gold-border)] bg-[var(--accent-gold-muted)] px-5 py-3 self-start">
-                <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent-gold)]" />
-                <span className="text-sm text-[var(--accent-gold)] tracking-wide font-medium">
-                  Completed a Security Test Engineer internship at Wizzybox Private Limited and later joined the company as a full-time Security Test Engineer.
-                </span>
-              </div>
             </div>
           </motion.div>
 

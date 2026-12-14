@@ -60,7 +60,7 @@ export default function Contact() {
               Let's Connect
             </h2>
             <p className="text-body text-white/70 mb-12 max-w-sm">
-              Hiring for Application Security, Mobile Security, Mobile VAPT or Security Test Engineer roles in Bengaluru or remote? I'm open to connecting with recruiters, security teams and engineering leaders.
+              Hiring for Application Security, Mobile Security, Mobile VAPT or Security Test Engineer roles in Bengaluru? I'm open to connecting with recruiters, security teams and engineering leaders.
             </p>
 
             <div className="flex flex-col gap-0">
