@@ -34,13 +34,13 @@ export default function About() {
             </h2>
             <div className="flex flex-col gap-5 max-w-xl">
               <p className="text-body text-[var(--text-ink-muted)]">
-                I'm a Security Test Engineer specializing in Android and mobile application security and Mobile VAPT, with 1+ year of hands-on security testing experience in the banking and financial domain. I've completed 100+ production Android APK security assessments covering static analysis with MobSF, JADX and Apktool, APK reverse engineering, and dynamic/runtime testing. I've also performed Frida-based testing across 60+ applications using existing scripts.
+                I'm a Security Test Engineer specializing in Android and iOS application security and Mobile VAPT, with 1+ year of hands-on security testing experience in the banking and financial domain. I've completed 150+ combined Android APK and iOS IPA security assessments. My Android testing includes static analysis with MobSF, JADX and Apktool, APK reverse engineering, and dynamic/runtime testing. I've also performed Frida-based testing across 60+ applications using existing scripts.
               </p>
               <p className="text-body text-[var(--text-ink-muted)]">
                 I go beyond automated scanning: every finding is validated manually with reproducible PoC steps, CVSS scoring and CWE classification. I've documented 50+ security findings with CVSS scoring and CWE classification, and collaborated with 10+ developers on remediation, retesting of fixed builds and formal closure.
               </p>
               <p className="text-body text-[var(--text-ink-muted)]">
-                I work at WizzyBox Private Limited, testing applications for the client Finacus Solutions Pvt. Ltd. in the banking and financial domain. I'm interested in Android Security Testing, Mobile Application Security and Mobile VAPT opportunities in Bengaluru.
+                I work at WizzyBox Private Limited, testing applications for the client Finacus Solutions Pvt. Ltd. in the banking and financial domain. I'm interested in Android and iOS Application Security, Mobile Application Security and Mobile VAPT opportunities in Bengaluru.
               </p>
             </div>
           </motion.div>
@@ -57,7 +57,9 @@ export default function About() {
               <p className="text-label text-[var(--accent-gold)] font-medium mb-5">Domain Expertise</p>
               <ul className="flex flex-col">
                 {[
-                  "Android & Mobile Application Security",
+                  "Android & iOS Application Security",
+                  "Android APK Security Testing",
+                  "iOS IPA Security Testing",
                   "Mobile VAPT",
                   "APK Reverse Engineering",
                   "Frida-Based Dynamic Testing",

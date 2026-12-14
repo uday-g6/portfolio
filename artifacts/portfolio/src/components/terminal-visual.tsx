@@ -6,11 +6,10 @@ import { useReducedMotion } from "@/hooks/useReducedMotion";
 const TERMINAL_LINES = [
   { type: "prompt", text: "$ whoami" },
   { type: "output", text: "uday@security:~$ role" },
-  { type: "output", text: "Security Test Engineer · Android & Mobile Application Security" },
+  { type: "output", text: "Security Test Engineer · Android & iOS Application Security" },
   { type: "prompt", text: "uday@security:~$ focus" },
-  { type: "output", text: "Android APK Security Testing" },
+  { type: "output", text: "Android APK & iOS IPA Security Testing" },
   { type: "output", text: "Mobile VAPT · Frida · Reverse Engineering" },
-  { type: "output", text: "API Security Testing" },
   { type: "output", text: "Web Application VAPT" },
   { type: "prompt", text: "uday@security:~$ status" },
   { type: "output", text: "[+] Security testing" },

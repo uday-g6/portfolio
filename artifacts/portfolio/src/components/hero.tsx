@@ -40,7 +40,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="text-label text-[var(--accent-gold)] max-w-[70%]"
           >
-            Security Test Engineer · Android & Mobile Application Security · Mobile VAPT
+            Security Test Engineer · Android & iOS Application Security · Mobile VAPT
           </motion.p>
           <motion.div
             initial={{ opacity: 0, x: 16 }}
@@ -69,7 +69,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.35 }}
             className="mt-5 text-[var(--text-ink)] text-lg md:text-xl font-light tracking-wide max-w-2xl"
           >
-            Security Test Engineer — Android & Mobile Application Security
+            Security Test Engineer — Android & iOS Application Security
           </motion.p>
 
           <motion.p
@@ -78,7 +78,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.45 }}
             className="mt-4 text-[var(--text-ink-muted)] text-base md:text-lg font-light tracking-wide max-w-3xl"
           >
-            Mobile VAPT · Android APK Security Testing · APK Reverse Engineering · Frida · Burp Suite · MobSF · JADX · Apktool
+            Mobile VAPT · Android APK Security Testing · iOS IPA Security Testing · APK Reverse Engineering · Frida · Burp Suite · MobSF · JADX · Apktool
           </motion.p>
         </div>
 
@@ -90,7 +90,7 @@ export default function Hero() {
           className="flex flex-col md:flex-row items-start md:items-end justify-between gap-8 border-t border-[var(--border-thin)] pt-8"
         >
           <p className="text-[var(--text-ink)] text-sm md:text-base leading-[1.8] font-light max-w-md">
-            Security Test Engineer at WizzyBox Private Limited with 1+ year of hands-on experience in Android and mobile application security, primarily in the banking and financial domain. My work includes static analysis, APK reverse engineering, dynamic and runtime testing, vulnerability validation, remediation support, retesting and CVSS-rated reporting. Open to Android Security Testing, Mobile Application Security and Mobile VAPT opportunities in Bengaluru.
+            Security Test Engineer at WizzyBox Private Limited with 1+ year of hands-on experience in mobile application security across Android APKs and iOS IPAs, primarily in the banking and financial domain. I have completed 150+ combined Android and iOS application security assessments. My Android testing includes static analysis, APK reverse engineering, and dynamic/runtime testing, alongside vulnerability validation, remediation support, retesting and CVSS-rated reporting. Open to Android and iOS Application Security and Mobile VAPT opportunities in Bengaluru.
           </p>
 
           <div className="flex flex-col gap-4 items-start md:items-end shrink-0">
@@ -149,7 +149,7 @@ export default function Hero() {
         className="relative z-10 grid grid-cols-2 md:grid-cols-4 bg-[var(--bg-dark)] text-white"
       >
         {[
-          { num: "100+", label: "Android APK Security Assessments" },
+          { num: "150+", label: "Android APK & iOS IPA Security Assessments" },
           { num: "60+", label: "Applications Tested Using Existing Frida Scripts" },
           { num: "50+", label: "Security Findings Documented" },
           { num: "10+", label: "Developers Collaborated With" },

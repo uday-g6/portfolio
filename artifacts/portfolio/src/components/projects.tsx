@@ -8,9 +8,9 @@ type Project = { num: string; title: string; context: string; desc: string; tool
 const ASSESSMENTS: Project[] = [
   {
     num: "01",
-    title: "Production Android APK Security Assessments",
+    title: "Android APK & iOS IPA Security Assessments",
     context: "Professional work · WizzyBox Private Limited · Client: Finacus Solutions Pvt. Ltd. (Banking & Financial Domain)",
-    desc: "100+ production Android APK security assessments informed by the OWASP Mobile Top 10 — static analysis, APK reverse engineering, dynamic/runtime testing and Frida-based dynamic testing using existing scripts (60+ applications), followed by CVSS-rated reporting, remediation support, retesting and closure.",
+    desc: "150+ combined Android APK and iOS IPA security assessments. Android testing includes OWASP Mobile Top 10–informed static analysis, APK reverse engineering, dynamic/runtime testing and Frida-based testing using existing scripts (60+ applications). Assessments are followed by vulnerability validation, CVSS-rated reporting, remediation support, retesting and closure.",
     tools: ["MobSF", "JADX", "Apktool", "Frida", "Burp Suite", "ADB", "Android Studio"],
     coverage: ["SSL pinning testing & bypass", "Root & emulator detection", "Certificate validation", "Debugging, developer mode & proxy/VPN detection", "App integrity & anti-hooking protections", "Insecure data storage & hardcoded secrets", "Android component configuration", "Cryptographic implementations"],
   },

@@ -4,8 +4,9 @@ import { SquareTerminal } from "lucide-react";
 import SectionIcon from "./section-icon";
 
 const SKILL_TIPS: Record<string, string> = {
-  "Android APK Security Testing": "Full-lifecycle security testing of production Android apps — static, dynamic, and runtime analysis",
-  "Mobile VAPT": "Vulnerability assessment and penetration testing of Android applications, informed by the OWASP Mobile Top 10",
+  "Android APK Security Testing": "Security testing of Android applications, including static, dynamic and runtime analysis",
+  "iOS IPA Security Testing": "Security assessment of iOS applications distributed as IPA packages",
+  "Mobile VAPT": "Mobile application vulnerability assessment and penetration testing across Android APK and iOS IPA applications",
   "OWASP MASVS / MASTG (familiar)": "Familiar with the OWASP Mobile Application Security Verification Standard and Testing Guide",
   "APK Reverse Engineering": "Static APK analysis with JADX, Apktool and MobSF — application logic, Android component configurations, hardcoded secrets, data storage and cryptographic implementations — alongside hands-on dynamic security testing of Android apps, practised since my internship",
   "Static Analysis": "Source- and bytecode-level review for insecure storage, hardcoded secrets, and Android component configurations",
@@ -57,8 +58,8 @@ const SKILL_TIPS: Record<string, string> = {
 
 const CATEGORIES = [
   {
-    id: "mobile", label: "Android & Mobile Security",
-    skills: ["Android APK Security Testing", "Mobile VAPT", "OWASP Mobile Top 10", "OWASP MASVS / MASTG (familiar)", "APK Reverse Engineering", "Static Analysis", "Dynamic Analysis", "Frida", "SSL Pinning Testing & Bypass", "Root Detection Testing", "Emulator Detection Testing", "Certificate Validation", "Android Runtime Security Controls", "Android Component Security"],
+    id: "mobile", label: "Android & iOS Mobile Security",
+    skills: ["Android APK Security Testing", "iOS IPA Security Testing", "Mobile VAPT", "OWASP Mobile Top 10", "OWASP MASVS / MASTG (familiar)", "APK Reverse Engineering", "Static Analysis", "Dynamic Analysis", "Frida", "SSL Pinning Testing & Bypass", "Root Detection Testing", "Emulator Detection Testing", "Certificate Validation", "Android Runtime Security Controls", "Android Component Security"],
   },
   {
     id: "vapt", label: "Web Application VAPT",
