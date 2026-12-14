@@ -4,7 +4,7 @@ import { SquareTerminal } from "lucide-react";
 import SectionIcon from "./section-icon";
 
 const SKILL_TIPS: Record<string, string> = {
-  "Android APK Security Testing": "Full-lifecycle security testing of production Android apps — static, dynamic, runtime, and API layers",
+  "Android APK Security Testing": "Full-lifecycle security testing of production Android apps — static, dynamic, and runtime analysis",
   "Mobile VAPT": "Vulnerability assessment and penetration testing of Android applications, informed by the OWASP Mobile Top 10",
   "OWASP MASVS / MASTG (familiar)": "Familiar with the OWASP Mobile Application Security Verification Standard and Testing Guide",
   "APK Reverse Engineering": "Static APK analysis with JADX, Apktool and MobSF — application logic, Android component configurations, hardcoded secrets, data storage and cryptographic implementations — alongside hands-on dynamic security testing of Android apps, practised since my internship",
@@ -21,16 +21,11 @@ const SKILL_TIPS: Record<string, string> = {
   "SQL Injection": "Test application inputs for SQL injection vulnerabilities",
   "Cross-Site Scripting (XSS)": "Test web applications for cross-site scripting as part of OWASP Top 10–based web application VAPT",
   "CSRF Testing": "Test web applications for cross-site request forgery (CSRF) vulnerabilities",
-  "Broken Access Control": "Test APIs for access-control weaknesses through authorization and BOLA / IDOR checks",
-  "Authentication Testing": "Test authentication controls and token validation on banking REST APIs through traffic intercepted in Burp Suite",
-  "Authorization Testing": "Verify object-level authorization (BOLA / IDOR) on API endpoints",
-  "BOLA / IDOR": "Broken Object Level Authorisation — the top API security risk per OWASP",
-  "API Security": "Auth, access-control, and data-exposure testing of REST APIs",
-  "API Security Testing": "Security testing of REST APIs, including authentication and authorization checks",
-  "REST API Security": "Security testing of REST APIs and validation of their authentication and authorization controls",
-  "OWASP API Security Top 10": "Used as a reference for API security testing",
-  "Burp Suite": "Primary interception proxy for manual web, mobile, and API testing",
-  "OWASP ZAP": "Open-source proxy/scanner for web and API testing",
+  "Broken Access Control": "Test web application access controls and verify that users can access only permitted resources",
+  "Authentication Testing": "Review web application login, session management, and authentication controls",
+  "Authorization Testing": "Verify that web application users can access only the resources permitted to their roles",
+  "Burp Suite": "Interception proxy for manual Android and web application security testing",
+  "OWASP ZAP": "Open-source proxy and scanner for web application security testing",
   "OWASP Mobile Top 10": "Familiar with the OWASP Mobile Top 10 and use it as a reference when testing Android applications",
   "CVSS Scoring": "Assign standardised severity scores to each finding for prioritisation",
   "CWE Classification": "Map each finding to its Common Weakness Enumeration category",
@@ -38,7 +33,7 @@ const SKILL_TIPS: Record<string, string> = {
   "Vulnerability Validation": "Manual confirmation and proof-of-concept for every reported finding",
   "Security Reporting": "CVSS-rated, reproducible vulnerability reports with remediation guidance",
   "Developer Remediation Support": "Explain findings, guide fixes, retest, and formally close vulnerabilities",
-  "Web Application Security": "Manual, OWASP-aligned testing of web applications and their APIs",
+  "Web Application Security": "Manual, OWASP-aligned testing of web applications",
   "Application Security": "Finding, validating, and helping remediate vulnerabilities in applications",
   "Security Misconfiguration": "Identify weak defaults, exposed interfaces, and missing hardening",
   "SSL Pinning Testing & Bypass": "Test certificate-pinning implementations and their resilience to runtime bypass using Frida",
@@ -46,7 +41,6 @@ const SKILL_TIPS: Record<string, string> = {
   "Emulator Detection Testing": "Verify that emulator-detection controls work as intended",
   "Certificate Validation": "Check how the app validates server certificates and handles untrusted ones",
   "Android Runtime Security Controls": "Debugging, developer mode, proxy/VPN detection, screen overlay/recording protections, app integrity, installation source and anti-hooking checks",
-  "Token Validation": "Assess API token validation and authentication behavior during security testing",
   "File Upload Security": "Test file upload functionality for security weaknesses",
   "Vulnerability Validation & PoC": "Reproducible proof-of-concept steps for every reported finding",
   "Retesting & Remediation": "Retest fixed builds and formally close vulnerabilities",
@@ -65,10 +59,6 @@ const CATEGORIES = [
   {
     id: "mobile", label: "Android & Mobile Security",
     skills: ["Android APK Security Testing", "Mobile VAPT", "OWASP Mobile Top 10", "OWASP MASVS / MASTG (familiar)", "APK Reverse Engineering", "Static Analysis", "Dynamic Analysis", "Frida", "SSL Pinning Testing & Bypass", "Root Detection Testing", "Emulator Detection Testing", "Certificate Validation", "Android Runtime Security Controls", "Android Component Security"],
-  },
-  {
-    id: "api", label: "API Security",
-    skills: ["API Security Testing", "REST API Security", "OWASP API Security Top 10", "Authentication Testing", "Authorization Testing", "BOLA / IDOR", "Token Validation", "Broken Access Control"],
   },
   {
     id: "vapt", label: "Web Application VAPT",

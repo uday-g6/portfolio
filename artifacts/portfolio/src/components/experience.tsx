@@ -5,18 +5,17 @@ import SectionIcon from "./section-icon";
 const EXPERIENCES = [
   {
     role: "Security Test Engineer",
-    company: "Wizzybox Private Limited",
+    company: "WizzyBox Private Limited",
     type: "Full-Time",
     location: "Bengaluru, India",
     period: "Jan 2026 – Present",
     client: "Finacus Solutions Pvt. Ltd. — Banking & Financial Domain",
     bullets: [
       "Contribute across the VAPT lifecycle for production Android banking applications, including security testing, vulnerability identification and validation, developer remediation support, retesting and final security assessment reporting.",
-      "Completed 100+ production Android APK security assessments covering static analysis with MobSF, JADX and Apktool, APK reverse engineering, dynamic/runtime security testing and API security testing.",
+      "Completed 100+ production Android APK security assessments covering static analysis with MobSF, JADX and Apktool, APK reverse engineering, and dynamic/runtime security testing.",
       "Performed Frida-based dynamic testing across 60+ applications using existing scripts for runtime security testing and validation, covering SSL pinning testing and bypass, root detection, emulator detection, certificate validation and debugging checks.",
       "Reverse-engineered APKs with JADX and Apktool to review application logic, Android component configurations, hardcoded secrets, data storage and cryptographic implementations.",
       "Tested Android runtime security controls including USB and wireless debugging, developer mode, proxy/VPN detection, screen overlay and screen recording protections, app integrity, installation source validation and anti-hooking protections.",
-      "Intercepted API traffic with Burp Suite to test authentication and authorization, BOLA/IDOR, insecure data handling and injection vulnerabilities across banking REST APIs.",
       "Conducted web application VAPT with Burp Suite and OWASP ZAP against OWASP Top 10 risk areas.",
       "Validated findings with reproducible PoC steps, CVSS scoring and CWE classification, and documented 50+ security findings with remediation recommendations.",
       "Collaborate with 10+ developers on remediation, retesting of fixed builds and formal closure, and contribute to final security assessment reporting.",
@@ -24,7 +23,7 @@ const EXPERIENCES = [
   },
   {
     role: "Security Test Engineer Intern",
-    company: "Wizzybox Private Limited",
+    company: "WizzyBox Private Limited",
     type: "Internship",
     location: "Bengaluru, India",
     period: "Apr 2025 – Aug 2025",

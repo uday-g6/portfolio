@@ -40,7 +40,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="text-label text-[var(--accent-gold)] max-w-[70%]"
           >
-            Security Test Engineer · Android & Mobile Application Security · Mobile VAPT · API Security
+            Security Test Engineer · Android & Mobile Application Security · Mobile VAPT
           </motion.p>
           <motion.div
             initial={{ opacity: 0, x: 16 }}
@@ -48,7 +48,7 @@ export default function Hero() {
             transition={{ duration: 0.6 }}
             className="text-label text-[var(--text-ink-muted)] text-right shrink-0"
           >
-            Bengaluru, India · Open to Remote
+            Bengaluru, India · Open to Opportunities
           </motion.div>
         </div>
 
@@ -78,7 +78,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.45 }}
             className="mt-4 text-[var(--text-ink-muted)] text-base md:text-lg font-light tracking-wide max-w-3xl"
           >
-            Mobile VAPT · API Security · Android APK Security Testing · APK Reverse Engineering · Frida · Burp Suite · MobSF · JADX
+            Mobile VAPT · Android APK Security Testing · APK Reverse Engineering · Frida · Burp Suite · MobSF · JADX · Apktool
           </motion.p>
         </div>
 
@@ -90,7 +90,7 @@ export default function Hero() {
           className="flex flex-col md:flex-row items-start md:items-end justify-between gap-8 border-t border-[var(--border-thin)] pt-8"
         >
           <p className="text-[var(--text-ink)] text-sm md:text-base leading-[1.8] font-light max-w-md">
-            Security Test Engineer at Wizzybox Private Limited with 1+ years of hands-on experience in Android/mobile application security, Mobile VAPT and API security for banking and financial applications. I contribute across the VAPT lifecycle — security testing, vulnerability validation, remediation support, retesting and CVSS-rated reporting. Open to Application Security, Mobile Security and Security Test Engineer roles in Bengaluru or remote.
+            Security Test Engineer at WizzyBox Private Limited with 1+ year of hands-on experience in Android and mobile application security, primarily in the banking and financial domain. My work includes static analysis, APK reverse engineering, dynamic and runtime testing, vulnerability validation, remediation support, retesting and CVSS-rated reporting. Open to Android Security Testing, Mobile Application Security and Mobile VAPT opportunities in Bengaluru.
           </p>
 
           <div className="flex flex-col gap-4 items-start md:items-end shrink-0">

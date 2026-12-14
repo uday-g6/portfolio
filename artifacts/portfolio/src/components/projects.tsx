@@ -16,11 +16,11 @@ const ASSESSMENTS: Project[] = [
   },
   {
     num: "02",
-    title: "API & Web Application VAPT",
+    title: "Supporting Web Application VAPT",
     context: "Professional work · Wizzybox Private Limited · Client: Finacus Solutions Pvt. Ltd. (Banking & Financial Domain)",
-    desc: "Intercepting API traffic of the banking applications with Burp Suite to test the REST APIs behind them, plus web application VAPT with Burp Suite and OWASP ZAP against OWASP Top 10 risk areas — every finding validated with reproducible PoC steps and reported with CVSS and CWE.",
+    desc: "Performed supporting web application security testing using Burp Suite and OWASP ZAP, following OWASP Top 10 testing practices. Findings were validated with reproducible PoC steps and documented with severity, impact and remediation guidance.",
     tools: ["Burp Suite", "OWASP ZAP"],
-    coverage: ["Authentication & authorization", "BOLA / IDOR", "Injection vulnerabilities", "Session handling", "Insecure data handling", "OWASP Top 10 & OWASP API Security Top 10"],
+    coverage: ["SQL injection testing", "Cross-site scripting (XSS)", "Security misconfiguration", "Broken access control checks", "Session management checks", "OWASP Top 10 risk areas"],
   },
 ];
 
@@ -105,7 +105,7 @@ export default function Projects() {
         <motion.div initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="flex flex-col gap-5">
           <p className="text-body text-[var(--text-ink-muted)] max-w-2xl">
             <span className="text-label text-[var(--accent-gold)] mr-3">VAPT lifecycle</span>
-            Static analysis → Dynamic &amp; runtime testing → API &amp; web testing → Validation (PoC, CVSS, CWE) → Reporting → Remediation &amp; closure
+            Static analysis → Dynamic &amp; runtime testing → Vulnerability validation (PoC, CVSS, CWE) → Reporting → Remediation &amp; retesting
           </p>
           <div className="border border-[var(--accent-gold-border)] px-5 py-4 self-start">
             <p className="text-label text-[var(--accent-gold)] font-medium">All security testing is performed only in authorized environments.</p>

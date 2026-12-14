@@ -9,7 +9,7 @@ export default function Footer() {
           <span className="font-display text-lg font-light text-white whitespace-nowrap">Uday G</span>
           <span className="hidden sm:inline text-white/15">·</span>
           <span className="text-label text-white/50 font-medium">
-            Security Test Engineer · Android & Mobile Application Security · API Security
+            Security Test Engineer · Android & Mobile Application Security · Mobile VAPT
           </span>
         </div>
         <p className="text-label text-white/55 tracking-widest uppercase order-last sm:order-none">
